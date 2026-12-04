@@ -1,7 +1,7 @@
 {
-    "versionCode":  10490,
-    "versionName":  "2.0-personal.28",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v2.0-personal.28/Stips-2.0.apk",
-    "sha256":  "c77f7b09ed1c7af5181b20a396ebba281af834d572e6d2a3cad5ed8642ecf4e0",
-    "notes":  "עדכונים אוטומטיים בתוך האפליקציה + שיפורי עיצוב ואנימציות (כרטיסי תשובות, התראות, תפריט, הגדרות)."
+    "versionCode":  1,
+    "versionName":  "1.0.1",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.1/Stips-2.0.apk",
+    "sha256":  "c83194d2ff6493f0c59a0dd1a421162c15612343ee61a32a987a7e4ea19328f6",
+    "notes":  "אתחול מערכת העדכונים: מספור גרסה חדש (1.0.1)."
 }
