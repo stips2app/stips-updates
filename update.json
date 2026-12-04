@@ -1,7 +1,7 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0.1",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.1/Stips-2.0.apk",
-    "sha256":  "c83194d2ff6493f0c59a0dd1a421162c15612343ee61a32a987a7e4ea19328f6",
-    "notes":  "אתחול מערכת העדכונים: מספור גרסה חדש (1.0.1)."
+    "versionCode":  2,
+    "versionName":  "1.0.2",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.2/Stips-2.0.apk",
+    "sha256":  "3d7144a628150d58e0aa5c6d27273b3f4c836986f4a107a7cd3de866a5fd7e85",
+    "notes":  "תיקון: כפתור הוספת-תשובה הצף לא מכסה יותר תוכן; ברירת מחדל: סטטיסטיקת שימוש אנונימית פעילה (בתוך אודות ופעולות נוספות)."
 }
