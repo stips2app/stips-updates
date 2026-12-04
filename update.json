@@ -1,7 +1,7 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.0.2",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.2/Stips-2.0.apk",
-    "sha256":  "3d7144a628150d58e0aa5c6d27273b3f4c836986f4a107a7cd3de866a5fd7e85",
-    "notes":  "תיקון: כפתור הוספת-תשובה הצף לא מכסה יותר תוכן; ברירת מחדל: סטטיסטיקת שימוש אנונימית פעילה (בתוך אודות ופעולות נוספות)."
+    "versionCode":  3,
+    "versionName":  "1.0.3",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.3/Stips-2.0.apk",
+    "sha256":  "b8ca5e92956c5ce45925d6291a15689c635b2b2fe19569aa459ed3600a85c3ab",
+    "notes":  "תיקון: כפתור \"שלח פרח\" בתשובות לשאלות שלך עבר לשורה משלו ולא חופף יותר את התאריך; ההסבר על סטטיסטיקת השימוש האנונימית מוסתר מאחורי חץ."
 }
