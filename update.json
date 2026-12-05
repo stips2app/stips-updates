@@ -1,7 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.3",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.3/Stips-2.0.apk",
-    "sha256":  "b8ca5e92956c5ce45925d6291a15689c635b2b2fe19569aa459ed3600a85c3ab",
-    "notes":  "תיקון: כפתור \"שלח פרח\" בתשובות לשאלות שלך עבר לשורה משלו ולא חופף יותר את התאריך; ההסבר על סטטיסטיקת השימוש האנונימית מוסתר מאחורי חץ."
+    "versionCode":  4,
+    "versionName":  "1.0.4",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.4/Stips-2.0.apk",
+    "sha256":  "d3d0ba338e830ef3523eb4148ec8a3f23da45c2b16b8a4c8b9c70685a0f6047a",
+    "notes":  "שיפורי עיצוב וניווט: כותרות לא נחתכות בגופן מוגדל, מסך יצירת קשר עם כפתור חזרה, כפתורים צפים מתחבאים בגלילה, כותרות על תמונות קריאות יותר, ואורחים מקבלים הזמנה להתחבר. תיקון מסך ריק במעבר בין התראות לצ׳אט ותקיעה במסך ההתחברות."
 }
