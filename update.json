@@ -1,7 +1,7 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.0.4",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.4/Stips-2.0.apk",
-    "sha256":  "d3d0ba338e830ef3523eb4148ec8a3f23da45c2b16b8a4c8b9c70685a0f6047a",
-    "notes":  "שיפורי עיצוב וניווט: כותרות לא נחתכות בגופן מוגדל, מסך יצירת קשר עם כפתור חזרה, כפתורים צפים מתחבאים בגלילה, כותרות על תמונות קריאות יותר, ואורחים מקבלים הזמנה להתחבר. תיקון מסך ריק במעבר בין התראות לצ׳אט ותקיעה במסך ההתחברות."
+    "versionCode":  5,
+    "versionName":  "1.0.5",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.5/Stips-2.0.apk",
+    "sha256":  "112baf4d814b63197c3be180056260ae289ed077473f4bea296f60c4c06f7aad",
+    "notes":  "גרסה נקייה: הוסרו כל מנגנוני האנליטיקה ואיסוף המידע (כולל Google Analytics), כל קוד הפרסומות ומפתחות שלא אמורים להיות באפליקציה. מידע ישן שנשמר במכשיר נמחק אוטומטית. בעת בחירת תמונה לשאלה מוצגות עכשיו רק תמונות של סטיפס."
 }
