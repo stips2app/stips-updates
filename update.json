@@ -1,7 +1,7 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.0.5",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.5/Stips-2.0.apk",
-    "sha256":  "112baf4d814b63197c3be180056260ae289ed077473f4bea296f60c4c06f7aad",
-    "notes":  "גרסה נקייה: הוסרו כל מנגנוני האנליטיקה ואיסוף המידע (כולל Google Analytics), כל קוד הפרסומות ומפתחות שלא אמורים להיות באפליקציה. מידע ישן שנשמר במכשיר נמחק אוטומטית. בעת בחירת תמונה לשאלה מוצגות עכשיו רק תמונות של סטיפס."
+    "versionCode":  6,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.6/Stips-2.0.apk",
+    "sha256":  "68bacc39473b3b2906f19c083381918393c066e29868825ce68b401ea986adce",
+    "notes":  "כפתור פרח חדש עם אנימציה, רענון רשימת ההתראות בפתיחה, חיפוש מראש מסך הבית, שמירת טיוטות והשלמת שמות בהקלדת @."
 }
