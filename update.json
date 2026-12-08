@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.6",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.6/Stips-2.0.apk",
-    "sha256":  "4f76e4324840e74d4addfa48bb45f91443e7e9985740d700d2937e4e1d64c203",
-    "notes":  "כפתור פרח חדש עם אנימציה, רענון רשימת ההתראות בפתיחה, חיפוש מראש מסך הבית, שמירת טיוטות והשלמת שמות בהקלדת @."
+    "versionCode":  7,
+    "versionName":  "1.0.7",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.7/Stips-2.0.apk",
+    "sha256":  "99a555461cbd0c778bf80eab81d88675e1cf62a9e2b2ddcb7c4a15860da53f07",
+    "notes":  "."
 }
