@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.7",
-    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.7/Stips-2.0.apk",
-    "sha256":  "99a555461cbd0c778bf80eab81d88675e1cf62a9e2b2ddcb7c4a15860da53f07",
-    "notes":  "."
+    "versionCode":  9,
+    "versionName":  "1.0.9",
+    "apkUrl":  "https://github.com/stips2app/stips-updates/releases/download/v1.0.9/Stips-2.0.apk",
+    "sha256":  "a8d60272548720973aca894b4e3a6aefbb9d8f2da987724f2d1f00654d518781",
+    "notes":  "עיצוב חדש."
 }
